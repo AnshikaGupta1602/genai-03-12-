@@ -1,6 +1,6 @@
 import pandas as pd
 
-path = "sample.pdf/student_records.xlsx"
+path = "sample.pdff/sample.xlsx"
 
 df = pd.read_excel(path)
 

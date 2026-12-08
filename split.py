@@ -1,5 +1,5 @@
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from load_pdf import load_pdf
+from load import load_pdf
 
 def split_text(text):
     splitter = RecursiveCharacterTextSplitter(
@@ -13,8 +13,9 @@ def split_text(text):
 
 if __name__ == "__main__":
     chunks = split_text(
-        load_pdf("/Users/anshikagupta/lect_2/sample.pdf")
+        load_pdf("sample.pdff/sample.pdf")
     )
 
     print(len(chunks))
-    print(chunks[0].page_content)
+    if chunks:
+        print(chunks[0].page_content)

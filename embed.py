@@ -7,14 +7,14 @@ from split import split_text
 load_dotenv()
 
 def built_vector_store(chunks):
-    embeddings = GoogleGenerativeAIEmbeddings(model="nomic-embed-text")
+    embeddings = GoogleGenerativeAIEmbeddings(model="models/text-embedding-004")
     vector_store = InMemoryVectorStore.from_texts(
-        texts=[chunks.page_content for chunk in chunks],
+        texts=[chunk.page_content for chunk in chunks],
         embedding=embeddings
     )
     return vector_store
 
 if __name__ == "__main__":
-    chunks = split_text(load_pdf("sample.pdf/student_records.pdf"))
+    chunks = split_text(load_pdf("sample.pdff/sample.pdf"))
     store = built_vector_store(chunks)
     print(store)
