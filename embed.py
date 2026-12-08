@@ -7,7 +7,7 @@ from split import split_text
 load_dotenv()
 
 def built_vector_store(chunks):
-    embeddings = GoogleGenerativeAIEmbeddings(model="models/text-embedding-004")
+    embeddings = GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-001")
     vector_store = InMemoryVectorStore.from_texts(
         texts=[chunk.page_content for chunk in chunks],
         embedding=embeddings
