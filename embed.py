@@ -15,6 +15,6 @@ def built_vector_store(chunks):
     return vector_store
 
 if __name__ == "__main__":
-    chunks = split_text(load_pdf("sample.pdff/sample.pdf"))
+    chunks = split_text(load_pdf("/Users/anshikagupta/lect_2/sample.pdff/sample.pdf"))
     store = built_vector_store(chunks)
     print(store)

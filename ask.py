@@ -6,7 +6,7 @@ from embed import built_vector_store
 from retrieve import retrieve
 
 load_dotenv()
-llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash")
+llm = ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite")
 
 
 def ask(question, context):
